@@ -9,6 +9,12 @@
  how a consumer would use the library or CLI tool (e.g. adding unit tests, updating documentation, etc) are not captured
  here.
 
+## Unreleased
+
+### Added
+- Added the `instructor` client to the SDK with methods to retrieve lesson details and query lesson notifications.
+- Added the `instructor` command group to the CLI (`show-lesson` and `list-notifications`).
+
 ## 2.12.7 - 2026-11-02
 - Fixed an issue where some event queries would not serialize correctly.
 

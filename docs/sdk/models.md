@@ -352,3 +352,26 @@ ExcludedUsersList is deprecated. Use ExcludedActorsList instead.
 
 ::: incydr.models.RiskIndicatorCategoriesResponsePage
     :docstring:
+
+## Instructor
+---
+
+### `InstructorLesson` model
+
+::: incydr.models.InstructorLesson
+    :docstring:
+
+### `ViewInfo` model
+
+::: incydr.models.ViewInfo
+    :docstring:
+
+### `LessonNotificationDetails` model
+
+::: incydr.models.LessonNotificationDetails
+    :docstring:
+
+### `LessonNotificationsPage` model
+
+::: incydr.models.LessonNotificationsPage
+    :docstring:
