@@ -698,3 +698,77 @@ Devices has been replaced by [Agents](#agents)
 * **POOR_SECURITY_PRACTICES** = `"POOR_SECURITY_PRACTICES"`
 * **SUSPICIOUS_SYSTEM_ACTIVITY** = `"SUSPICIOUS_SYSTEM_ACTIVITY"`
 * **CUSTOM** = `"CUSTOM"`
+
+## Instructor
+
+### Lesson Categories
+
+::: incydr.enums.instructor.LessonCategory
+    :docstring:
+
+* **SITUATIONAL** = `"Situational"`
+* **RESPONSIVE** = `"Responsive"`
+* **CUSTOM** = `"Custom"`
+
+### Lesson Mutable Paths
+
+::: incydr.enums.instructor.LessonMutablePath
+    :docstring:
+
+* **VIDEO_URL** = `"VideoUrl"`
+* **THUMBNAIL_URL** = `"ThumbnailUrl"`
+* **EMAIL_SUBJECT** = `"EmailSubject"`
+* **EMAIL_MESSAGE** = `"EmailMessage"`
+* **NAME** = `"Name"`
+* **DESCRIPTION** = `"Description"`
+* **CATEGORY** = `"Category"`
+
+### View States
+
+::: incydr.enums.instructor.ViewState
+    :docstring:
+
+* **UNWATCHED** = `"Unwatched"`
+* **WATCHED** = `"Watched"`
+* **UNTRACKABLE** = `"Untrackable"`
+* **UNWATCHABLE** = `"Unwatchable"`
+
+### Notification Sort Fields
+
+::: incydr.enums.instructor.NotificationSortField
+    :docstring:
+
+* **SENT_TIME** = `"SentTime"`
+* **ACTOR** = `"Actor"`
+* **LESSON_TITLE** = `"LessonTitle"`
+* **WATCHED_TIME** = `"WatchedTime"`
+* **LESSON_CATEGORY** = `"LessonCategory"`
+
+### Originating Methods
+
+::: incydr.enums.instructor.OriginatingMethod
+    :docstring:
+
+* **MANUAL** = `"Manual"`
+* **AUTOMATED_VIA_ALERTING** = `"AutomatedViaAlerting"`
+* **AUTOMATED_VIA_WATCHLIST_TRIGGER** = `"AutomatedViaWatchlistTrigger"`
+
+### Messaging Methods
+
+::: incydr.enums.instructor.MessagingMethod
+    :docstring:
+
+* **EMAIL** = `"Email"`
+* **SLACK** = `"Slack"`
+* **TEAMS** = `"Teams"`
+* **THIRD_PARTY_INTEGRATION** = `"ThirdPartyIntegration"`
+
+### Lesson Notification Statuses
+
+::: incydr.enums.instructor.LessonNotificationStatus
+    :docstring:
+
+* **MANUAL_RESPONSE** = `"ManualResponse"`
+* **SKIPPED** = `"Skipped"`
+* **SENT** = `"Sent"`
+* **FAILED** = `"Failed"`

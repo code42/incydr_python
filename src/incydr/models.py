@@ -25,6 +25,10 @@ from _incydr_sdk.file_events.models.response import FileEventGroup
 from _incydr_sdk.file_events.models.response import FileEventsPage
 from _incydr_sdk.file_events.models.response import GroupedFileEventResponse
 from _incydr_sdk.file_events.models.response import SavedSearch
+from _incydr_sdk.instructor.models import InstructorLesson
+from _incydr_sdk.instructor.models import LessonNotificationDetails
+from _incydr_sdk.instructor.models import LessonNotificationsPage
+from _incydr_sdk.instructor.models import ViewInfo
 from _incydr_sdk.risk_indicator_categories.models import RiskIndicator
 from _incydr_sdk.risk_indicator_categories.models import (
     RiskIndicatorCategoriesResponsePage,
@@ -117,6 +121,10 @@ __all__ = [
     "RiskIndicatorSubcategory",
     "RiskIndicatorCategory",
     "RiskIndicatorCategoriesResponsePage",
+    "InstructorLesson",
+    "ViewInfo",
+    "LessonNotificationDetails",
+    "LessonNotificationsPage",
 ]
 
 

@@ -19,6 +19,7 @@ from _incydr_cli.cmds.devices import devices
 from _incydr_cli.cmds.directory_groups import directory_groups
 from _incydr_cli.cmds.file_events import file_events
 from _incydr_cli.cmds.files import files as files_client
+from _incydr_cli.cmds.instructor import instructor
 from _incydr_cli.cmds.legal_hold import legal_hold
 from _incydr_cli.cmds.orgs import orgs
 from _incydr_cli.cmds.risk_indicator_categories import risk_indicator_categories
@@ -86,6 +87,7 @@ incydr.add_command(devices)
 incydr.add_command(directory_groups)
 incydr.add_command(file_events)
 incydr.add_command(files_client)
+incydr.add_command(instructor)
 incydr.add_command(cases)
 incydr.add_command(risk_profiles)
 incydr.add_command(risk_indicator_categories)

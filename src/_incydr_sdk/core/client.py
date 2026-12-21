@@ -24,6 +24,7 @@ from _incydr_sdk.devices.client import DevicesClient
 from _incydr_sdk.directory_groups.client import DirectoryGroupsClient
 from _incydr_sdk.file_events.client import FileEventsClient
 from _incydr_sdk.files.client import FilesClient
+from _incydr_sdk.instructor.client import InstructorClient
 from _incydr_sdk.legal_hold.client import LegalHoldClient
 from _incydr_sdk.orgs.client import OrgsClient
 from _incydr_sdk.risk_indicator_categories.client import RiskIndicatorCategories
@@ -130,6 +131,7 @@ class Client:
         self._directory_groups = DirectoryGroupsClient(self)
         self._file_events = FileEventsClient(self)
         self._files = FilesClient(self)
+        self._instructor = InstructorClient(self)
         self._legal_hold = LegalHoldClient(self)
         self._orgs = OrgsClient(self)
         self._sessions = SessionsClient(self)
@@ -319,6 +321,17 @@ class Client:
             >>> client.files.v1.get_file_by_sha256("sha256 hash", "/path/to/file.extension")
         """
         return self._files
+
+    @property
+    def instructor(self):
+        """
+        Property returning an [`InstructorClient`](../instructor) for interacting with `/v1/instructor` API endpoints.
+
+        Usage:
+
+            >>> client.instructor.v1.get_lesson("lesson-id")
+        """
+        return self._instructor
 
     @property
     def legal_hold(self):
